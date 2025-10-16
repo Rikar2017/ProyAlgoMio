@@ -1,10 +1,15 @@
-import AuthPage from "./pages/login/auth_page.jsx";
+import React from "react";
+import { Outlet } from "react-router-dom";
+import Navbar from "./components/navbar/navbar.jsx";
 
 function App() {
   return (
-    <>
-      <AuthPage />
-    </>
+    <div>
+      <Navbar />
+      <main>
+        <Outlet />
+      </main>
+    </div>
   );
 }
 
